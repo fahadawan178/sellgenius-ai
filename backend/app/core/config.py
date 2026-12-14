@@ -27,7 +27,7 @@ class Settings:
     OPENAI_API_KEY: str = os.getenv("OPENAI_API_KEY", "")
     OPENAI_MODEL: str = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
     SMTP_HOST: str = os.getenv("SMTP_HOST", "")
-    UPLOAD_DIR: Path = Path(__file__).resolve().parents[2] / "uploads"
+    UPLOAD_DIR: Path = Path("/tmp/uploads") if os.getenv("VERCEL") else Path(__file__).resolve().parents[2] / "uploads"
     MAX_UPLOAD_BYTES: int = 5 * 1024 * 1024
 
 
