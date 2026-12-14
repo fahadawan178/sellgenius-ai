@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="80" r="170" fill="#ffffff" opacity="0.14"/><circle cx="90" cy="530" r="140" fill="#ffffff" opacity="0.12"/>
+<circle cx="400" cy="305" r="215" fill="#ffffff" opacity="0.16"/>
+<path d="M150 420 C240 420 300 380 360 320 L430 250 C470 300 560 330 640 350 L650 420Z" fill="#f97316" opacity="0.92"/><rect x="140" y="420" width="520" height="34" rx="16" fill="#ffffff" opacity="0.85"/><path d="M380 310 L430 350 M420 280 L470 320" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
+<text x="400" y="548" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Street Runner Shoes</text>
+<text x="400" y="578" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" fill="#ffffff" opacity="0.85">UrbanKart Fashion</text>
+</svg>
